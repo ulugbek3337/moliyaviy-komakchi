@@ -1,0 +1,52 @@
+﻿# Build output
+bin/
+obj/
+.vs/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+# IDE
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Databases and backups
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+*-shm
+*-wal
+*.bak
+*.backup
+*.old
+Backups/
+Backup/
+
+# Secrets and certificates
+.env
+.env.*
+!.env.example
+secrets.json
+*credentials*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Packages and archives
+*.zip
+*.7z
+*.rar

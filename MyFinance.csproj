@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Only compile the reviewed source files. This prevents stale source files left by older ZIP extractions from creating duplicate types. -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>MyFinance</AssemblyName>
+    <Version>1.5.3</Version>
+    <RootNamespace>MyFinance</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\Brand\MoliyaviyKomakchi.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16"/>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="GlobalUsings.cs"/>
+    <Compile Include="AppStoragePaths.cs"/>
+    <Compile Include="ThemeService.cs"/>
+    <Compile Include="App.xaml.cs"/>
+    <Compile Include="MainWindow.xaml.cs"/>
+    <Compile Include="Models\FinanceModels.cs"/>
+    <Compile Include="Models\PlanningModels.cs"/>
+    <Compile Include="Services\DatabaseService.cs"/>
+    <Compile Include="Services\BankCsvParser.cs"/>
+    <Compile Include="PlanningWindow.xaml.cs"/>
+    <Compile Include="Security\PinChangeWindow.cs"/>
+    <Compile Include="Security\PinGateWindow.cs"/>
+    <Compile Include="Security\PinService.cs"/>
+    <Compile Include="Security\SecurityService.cs"/>
+  </ItemGroup>
+</Project>

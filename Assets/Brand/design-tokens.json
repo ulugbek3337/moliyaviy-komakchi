@@ -1,0 +1,118 @@
+{
+  "brand": {
+    "name": "Moliyaviy Ko‘makchi",
+    "tagline": "Pul boshqaruvida aqlli yordamchi.",
+    "currency": "UZS"
+  },
+  "colors": {
+    "brand": {
+      "deepNavy": "#0B1F3A",
+      "midnightBlue": "#102C46",
+      "emerald": "#00C987",
+      "brightGreen": "#00D68F",
+      "gold": "#F5C451"
+    },
+    "dark": {
+      "background": "#071525",
+      "sidebar": "#0B1F33",
+      "surface": "#10283F",
+      "surfaceElevated": "#163149",
+      "border": "#29455F",
+      "textPrimary": "#F4F8FC",
+      "textSecondary": "#A7B6C8",
+      "accent": "#00C987",
+      "success": "#00D68F",
+      "warning": "#F5C451",
+      "danger": "#F16D78"
+    },
+    "light": {
+      "background": "#F4F7FA",
+      "sidebar": "#FFFFFF",
+      "surface": "#FFFFFF",
+      "surfaceElevated": "#F8FAFC",
+      "border": "#DCE5EC",
+      "textPrimary": "#0B1F3A",
+      "textSecondary": "#53677B",
+      "accent": "#008F68",
+      "success": "#008F68",
+      "warning": "#B7791F",
+      "danger": "#C74858"
+    }
+  },
+  "typography": {
+    "family": "Manrope, Segoe UI, sans-serif",
+    "fallback": "Segoe UI",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extraBold": 800
+    },
+    "runtimeFallback": "Segoe UI"
+  },
+  "spacing": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 24,
+    "6": 32,
+    "7": 40,
+    "8": 48
+  },
+  "radius": {
+    "small": 7,
+    "medium": 12,
+    "large": 16,
+    "pill": 999
+  },
+  "motion": {
+    "microMs": 120,
+    "standardMs": 210,
+    "entranceMs": 260
+  },
+  "layout": {
+    "spacingUnitPx": 8,
+    "contentMaxWidthPx": 1440,
+    "sidebarExpandedWidthPx": 184,
+    "sidebarCompactWidthPx": 72,
+    "desktopBreakpointPx": 1120,
+    "tabletBreakpointPx": 820,
+    "mobileBreakpointPx": 560,
+    "gridGapPx": 16
+  },
+  "components": {
+    "button": {
+      "heightPx": 38,
+      "radiusPx": 8,
+      "horizontalPaddingPx": 14
+    },
+    "input": {
+      "heightPx": 38,
+      "radiusPx": 8,
+      "horizontalPaddingPx": 10
+    },
+    "card": {
+      "radiusPx": 16,
+      "paddingPx": 16,
+      "borderWidthPx": 1
+    },
+    "icon": {
+      "xsPx": 14,
+      "smPx": 18,
+      "mdPx": 22,
+      "lgPx": 28,
+      "xlPx": 36
+    },
+    "table": {
+      "rowMinHeightPx": 38,
+      "headerHeightPx": 40
+    }
+  },
+  "elevation": {
+    "level0": "none",
+    "level1": "0 2px 8px rgba(0,0,0,0.12)",
+    "level2": "0 8px 24px rgba(0,0,0,0.18)"
+  }
+}

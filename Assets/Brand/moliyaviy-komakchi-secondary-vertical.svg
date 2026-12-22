@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" role="img" aria-label="Moliyaviy Ko‘makchi vertikal logo">
+  <rect x="92" y="8" width="116" height="116" rx="32" fill="#00C987"/>
+  <path d="M113 91V63l18 11 19-29 18 11 20-25" fill="none" stroke="#071525" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 31h14v15" fill="none" stroke="#071525" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="176" text-anchor="middle" font-family="Manrope, Segoe UI, sans-serif" font-size="23" font-weight="800" fill="#F4F8FC">Moliyaviy</text>
+  <text x="150" y="207" text-anchor="middle" font-family="Manrope, Segoe UI, sans-serif" font-size="23" font-weight="800" fill="#F4F8FC">Ko‘makchi</text>
+  <text x="150" y="237" text-anchor="middle" font-family="Manrope, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#A7B6C8">Pul boshqaruvida aqlli yordamchi.</text>
+</svg>

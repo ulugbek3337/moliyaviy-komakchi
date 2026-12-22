@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-label="Moliyaviy Ko‘makchi — Pul boshqaruvida aqlli yordamchi">
+  <rect x="4" y="4" width="112" height="112" rx="30" fill="#00C987"/>
+  <path d="M25 84V57l17 10 18-27 18 10 17-24" fill="none" stroke="#071525" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 26h15v16" fill="none" stroke="#071525" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="56" font-family="Manrope, Segoe UI, sans-serif" font-size="35" font-weight="800" fill="#0B1F3A">Moliyaviy Ko‘makchi</text>
+  <text x="142" y="88" font-family="Manrope, Segoe UI, sans-serif" font-size="16" font-weight="500" fill="#53677B">Pul boshqaruvida aqlli yordamchi.</text>
+</svg>
